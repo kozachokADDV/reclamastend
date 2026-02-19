@@ -1,0 +1,34 @@
+# System files
+.DS_Store
+Thumbs.db
+*.tmp
+~*
+
+# Backups (зберігаємо тільки у GitHub, не на сервері)
+backups/
+index_v*.html
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local env
+.env
+.env.local
+
+# Node/npm (если буде потрібна)
+node_modules/
+npm-debug.log
+
+# Docs та служові файли
+*.docx
+SEO_Keyword_Strategy_TOP5.docx
+~$*.docx
+
+# Фото архіви (якщо вони дублюються)
+1/
+2/
+"foto our work"/
+generated-logo.webp
